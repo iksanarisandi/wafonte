@@ -1,0 +1,16 @@
+# Dependency
+node_modules/
+
+# Netlify lokal
+.netlify/
+
+# Rahasia — JANGAN commit
+.env
+
+# OS / log
+.DS_Store
+*.log
+
+# Claude Code (config lokal agent)
+.claude/
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WA Sender — Fonnte API</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>💬 WA Sender</h1>
+      <p class="subtitle">Belajar Fonnte API — kirim pesan WhatsApp dari web</p>
+
+      <form id="send-form">
+        <label for="target">Nomor tujuan</label>
+        <input
+          id="target"
+          name="target"
+          type="text"
+          placeholder="0812xxxxxxx  (atau 62812...)"
+          autocomplete="off"
+          required
+        />
+        <small>Bisa banyak nomor, pisahkan koma. Contoh: <code>081234,081235</code></small>
+
+        <label for="countryCode">Kode negara</label>
+        <input id="countryCode" name="countryCode" type="text" value="62" />
+        <small>62 = Indonesia. Angka 0 di depan nomor otomatis diganti kode ini.</small>
+
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tulis pesan di sini..."></textarea>
+
+        <button id="submit" type="submit">Kirim Pesan</button>
+      </form>
+
+      <div id="result" class="result" hidden></div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

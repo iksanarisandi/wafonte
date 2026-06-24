@@ -1,0 +1,18 @@
+# Konfigurasi Netlify
+# Dokumentasi: https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  # Hanya folder public/ yang di-host. File sensitif (.env, function source,
+  # README) di luar folder ini supaya TIDAK ikut ter-deploy ke publik.
+  publish = "public"
+  # Tidak ada build step — ini site statis murni + function.
+
+[build.environment]
+  # Node 18+ sudah punya fetch() global, dipakai oleh function.
+  NODE_VERSION = "20"
+
+[functions]
+  # Folder berisi serverless functions.
+  directory = "functions"
+
+# Cara jalan lokal: ketik  `netlify dev`  lalu buka http://localhost:8888
